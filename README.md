@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**khaldaharki/khaldaharki** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GitHub Username: khaldaharki
 
-Here are some ideas to get you started:
+## About 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Software Engineering Student
+- Nineveh University, Iraq
+- Interested in Web Development and Java Programming
+
+## Projects
+
+- Dental Appointment Management System
+
+## Skills
+
+HTML | CSS | JavaScript | Java | Git | GitHub
+C++  | SQL | python 
+
+## Links
+
+- GitHub: https://github.com/khaldaharki
+- Portfolio: https://bio.site/khaldaharki
